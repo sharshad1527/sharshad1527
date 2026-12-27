@@ -256,8 +256,8 @@
     <g transform="translate(38, 678)">
       <rect width="808" height="54" rx="10" fill="url(#glass)" stroke="#cbd5e1" stroke-width="1.1"/>
       <text x="20" y="21" font-family="ui-monospace, monospace" font-size="9.5" fill="#c2410c" letter-spacing="1.4">// APPSEC &amp; OFFENSIVE LABS</text>
-      <text x="20" y="40" font-family="ui-monospace, monospace" font-size="10.2" fill="#0f2942">
-        OWASP Top 10 · Request Inspection · Access Control / RLS · Path Traversal · Safe Extraction · Burp Suite · HTB · PortSwigger · Metasploitable
+      <text x="404" y="40" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.2" fill="#0f2942">
+        OWASP Top 10 · Request Inspection · Access Control / RLS · Path Traversal · Burp Suite · HTB · PortSwigger · Metasploitable
       </text>
     </g>
 
