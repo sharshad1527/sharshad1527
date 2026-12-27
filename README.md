@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=4">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=4">
-    <img src="./assets/banner-dark.svg?v=4" alt="Harshad Sundar - Application Security, Automation, Systems" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=5">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=5">
+    <img src="./assets/banner-dark.svg?v=5" alt="Harshad Sundar - Application Security, Automation, Systems" width="100%">
   </picture>
 </div>
 
