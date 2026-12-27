@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/poster-dark.svg?v=1">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/poster-light.svg?v=1">
-    <img src="./assets/poster-dark.svg?v=1" alt="Harshad Sundar - Systems & Projects Bento Poster" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/poster-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/poster-light.svg?v=2">
+    <img src="./assets/poster-dark.svg?v=2" alt="Harshad Sundar - Systems & Projects Bento Poster" width="100%">
   </picture>
 
   <br><br>
