@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/poster-dark.svg?v=5">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/poster-light.svg?v=5">
-    <img src="./assets/poster-dark.svg?v=5" alt="Harshad Sundar - Systems & Projects Bento Poster" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/poster-dark.svg?v=6">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/poster-light.svg?v=6">
+    <img src="./assets/poster-dark.svg?v=6" alt="Harshad Sundar - Application Security, Red Teaming & Systems Portfolio" width="100%">
   </picture>
 
   <br><br>
@@ -14,55 +14,9 @@
   <a href="https://github.com/sharshad1527/Oracle-Capacity-Sentinel"><img src="https://img.shields.io/badge/Oracle--Sentinel-334155?style=flat-square&logo=github&logoColor=white" alt="Oracle-Capacity-Sentinel" /></a>
   <a href="https://github.com/sharshad1527/PyThumb-Optimizer"><img src="https://img.shields.io/badge/PyThumb-334155?style=flat-square&logo=github&logoColor=white" alt="PyThumb-Optimizer" /></a>
   <a href="https://github.com/sharshad1527/meta-rayban-converter"><img src="https://img.shields.io/badge/meta--rayban-334155?style=flat-square&logo=github&logoColor=white" alt="meta-rayban-converter" /></a>
-</div>
 
-<br>
+  <br><br>
 
-<details>
-  <summary><b>Architecture Flows (DLP Proxy &amp; Havia Voice)</b></summary>
-  <br>
-
-  **DLP Sandbox Gateway**
-  ```mermaid
-  flowchart LR
-    A["LLM Client"] --> B["FastAPI Proxy (127.0.0.1:8443)"]
-    B --> C["Mask Keys, PII & Custom Terms"]
-    C --> D[("SQLite WAL")]
-    C --> E["Upstream Router"]
-    E -->|"HTTP 429 IP limit"| F["fcntl.flock: Rotate VPN IP"]
-    F --> E
-    E --> G["Restore Values (JSON & SSE)"]
-    G --> A
-  ```
-
-  **Havia Voice Agent**
-  ```mermaid
-  flowchart LR
-    A["Matrix + LiveKit Room"] --> B["Noise Filter + Silero VAD v5"]
-    B -->|"Primary"| C["Gemini Live (Tools + Callbacks)"]
-    B -->|"Fallback"| D["Groq Whisper / Moonshine Base"]
-    D --> E["LLM"]
-    E --> F["Azure Edge / Kokoro-82M"]
-    C --> G["20 ms Audio Pacer"]
-    F --> G
-    G --> A
-  ```
-</details>
-
-<details>
-  <summary><b>Certifications, Labs &amp; Core Toolkit</b></summary>
-  <br>
-
-  - **TryHackMe Advent of Cyber 2025** — 24 hands-on challenges across web exploitation, network forensics, and defensive security (`THM-2BGHUQRNUB`)
-  - **TryHackMe Advent of Cyber 2026** — In progress
-  - **Self-directed labs:** TryHackMe, Hack The Box, PortSwigger Web Security Academy, Metasploitable
-  - **Toolkit:**
-    <br><img src="https://skillicons.dev/icons?i=python,bash,linux,fastapi,sqlite,git,qt,react,ts,java&perline=10" alt="Tech Stack Icons" />
-</details>
-
-<br>
-
-<div align="center">
   <a href="https://linkedin.com/in/sharshad1527"><img src="https://img.shields.io/badge/LinkedIn-1B365D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="26"/></a>
   &nbsp;
   <a href="mailto:dev.sharshad1527@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="26"/></a>

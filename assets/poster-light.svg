@@ -1,25 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 822" width="880" height="822">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 1160" width="880" height="1160">
   <defs>
-    <clipPath id="canvas"><rect width="880" height="822" rx="18"/></clipPath>
+    <clipPath id="canvas"><rect width="880" height="1160" rx="18"/></clipPath>
     <clipPath id="term-clip"><rect x="572" y="34" width="274" height="148" rx="12"/></clipPath>
 
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="50%" stop-color="#f1f5f9"/>
+      <stop offset="48%" stop-color="#f1f5f9"/>
       <stop offset="100%" stop-color="#e0e7ff"/>
     </linearGradient>
-
-    <radialGradient id="glow1" cx="12%" cy="8%" r="44%">
+    <radialGradient id="glow1" cx="12%" cy="6%" r="36%">
       <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2" cx="88%" cy="20%" r="38%">
+    <radialGradient id="glow2" cx="88%" cy="18%" r="32%">
       <stop offset="0%" stop-color="#ea580c" stop-opacity="0.13"/>
       <stop offset="100%" stop-color="#ea580c" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow3" cx="50%" cy="94%" r="44%">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.12"/>
+    <radialGradient id="glow3" cx="22%" cy="74%" r="38%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.11"/>
       <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow4" cx="84%" cy="90%" r="34%">
+      <stop offset="0%" stop-color="#0f766e" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#0f766e" stop-opacity="0"/>
     </radialGradient>
 
     <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -36,9 +39,8 @@
 
     <linearGradient id="glass" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0.88"/>
-      <stop offset="100%" stop-color="#f8fafc" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f8fafc" stop-opacity="0.96"/>
     </linearGradient>
-
     <linearGradient id="scan" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#2563eb" stop-opacity="0"/>
       <stop offset="50%" stop-color="#2563eb" stop-opacity="0.1"/>
@@ -54,45 +56,46 @@
   </defs>
 
   <g clip-path="url(#canvas)">
-    <rect width="880" height="822" fill="url(#bg)"/>
-    <rect width="880" height="822" fill="url(#glow1)"/>
-    <rect width="880" height="822" fill="url(#glow2)"/>
-    <rect width="880" height="822" fill="url(#glow3)"/>
-    <rect width="880" height="822" fill="url(#grid-sm)"/>
-    <rect width="880" height="822" fill="url(#grid-lg)"/>
+    <rect width="880" height="1160" fill="url(#bg)"/>
+    <rect width="880" height="1160" fill="url(#glow1)"/>
+    <rect width="880" height="1160" fill="url(#glow2)"/>
+    <rect width="880" height="1160" fill="url(#glow3)"/>
+    <rect width="880" height="1160" fill="url(#glow4)"/>
+    <rect width="880" height="1160" fill="url(#grid-sm)"/>
+    <rect width="880" height="1160" fill="url(#grid-lg)"/>
 
     <rect x="0" y="0" width="880" height="4" fill="url(#accent)"/>
-    <rect x="0" y="819" width="880" height="3" fill="url(#accent)" opacity="0.5"/>
+    <rect x="0" y="1157" width="880" height="3" fill="url(#accent)" opacity="0.5"/>
 
     <!-- Corner crosshairs -->
     <g stroke="#64748b" stroke-width="1" opacity="0.45">
       <line x1="16" y1="20" x2="26" y2="20"/><line x1="21" y1="15" x2="21" y2="25"/>
       <line x1="854" y1="20" x2="864" y2="20"/><line x1="859" y1="15" x2="859" y2="25"/>
-      <line x1="16" y1="802" x2="26" y2="802"/><line x1="21" y1="797" x2="21" y2="807"/>
-      <line x1="854" y1="802" x2="864" y2="802"/><line x1="859" y1="797" x2="859" y2="807"/>
+      <line x1="16" y1="1140" x2="26" y2="1140"/><line x1="21" y1="1135" x2="21" y2="1145"/>
+      <line x1="854" y1="1140" x2="864" y2="1140"/><line x1="859" y1="1135" x2="859" y2="1145"/>
     </g>
 
-    <!-- Header hero text -->
+    <!-- HERO -->
     <g transform="translate(38, 0)">
       <text x="0" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1b365d" letter-spacing="1">
-        $ whoami  //  python · linux · security
+        $ whoami  //  appsec · red-team · python
       </text>
-      <rect x="322" y="46" width="7.5" height="14" rx="1" fill="#ea580c">
+      <rect x="330" y="46" width="7.5" height="14" rx="1" fill="#ea580c">
         <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
       </rect>
       <text x="0" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="42" font-weight="800" fill="#0f2942" letter-spacing="-1">
         Harshad Sundar
       </text>
       <text x="0" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" fill="#334155">
-        Application Security · Automation · Systems
+        Application Security · Offensive Labs · Python Automation
       </text>
       <text x="0" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#475569">
         Self-taught developer finishing 12th grade (NIOS, 2027) · Linux daily since 2021
       </text>
-      <rect x="0" y="176" width="96" height="2.5" rx="1.25" fill="url(#accent)"/>
+      <rect x="0" y="176" width="104" height="2.5" rx="1.25" fill="url(#accent)"/>
     </g>
 
-    <!-- Animated conduit connecting hero to terminal -->
+    <!-- Conduit to terminal -->
     <g stroke="#1b365d" stroke-width="1.2" fill="none" opacity="0.28">
       <line x1="516" y1="110" x2="572" y2="110" stroke-dasharray="5 5">
         <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="2.2s" repeatCount="indefinite"/>
@@ -104,7 +107,7 @@
       <animate attributeName="opacity" values="0;1;1;0" dur="2.6s" repeatCount="indefinite"/>
     </circle>
 
-    <!-- Top-right glass terminal card -->
+    <!-- Glass terminal card -->
     <rect x="572" y="34" width="274" height="148" rx="12" fill="url(#glass)" stroke="#cbd5e1" stroke-width="1.2"/>
     <g clip-path="url(#term-clip)">
       <rect x="572" y="34" width="274" height="26" fill="#e2e8f0" fill-opacity="0.72"/>
@@ -117,7 +120,6 @@
       <rect x="572" y="34" width="274" height="26" fill="url(#scan)">
         <animate attributeName="y" values="34;182;34" dur="5.8s" repeatCount="indefinite"/>
       </rect>
-
       <g font-family="ui-monospace, monospace" font-size="10.5">
         <text x="588" y="84" fill="#64748b">focus   <tspan fill="#1d4ed8">appsec · red-team</tspan></text>
         <text x="588" y="105" fill="#64748b">os      <tspan fill="#0f172a">linux daily (2021+)</tspan></text>
@@ -125,7 +127,6 @@
         <text x="588" y="147" fill="#64748b">cert    <tspan fill="#047857">thm aoc 2025 · 24/24</tspan></text>
         <text x="588" y="168" fill="#64748b">status  <tspan fill="#c2410c">building &amp; learning</tspan></text>
       </g>
-
       <circle cx="828" cy="164" r="3.6" fill="#16a34a">
         <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
       </circle>
@@ -135,44 +136,26 @@
       </circle>
     </g>
 
-    <!-- ABOUT GLASS STRIP -->
+    <!-- ABOUT -->
     <g transform="translate(38, 200)">
       <rect width="808" height="68" rx="12" fill="url(#glass)" stroke="#cbd5e1" stroke-width="1.1"/>
       <text x="20" y="25" font-family="ui-monospace, monospace" font-size="9.5" fill="#1b365d" letter-spacing="1.4">// ABOUT</text>
-      <text x="20" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.8" fill="#0f2942">
-        I use AI tools to move faster while putting the real time into the fundamentals: reading network traffic,
+      <text x="20" y="45" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.6" fill="#0f2942">
+        Focused on application security, red-teaming labs, and Python automation. I use AI tools to move faster while
       </text>
-      <text x="20" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.8" fill="#475569">
-        tracing code paths, testing limits, and fixing root causes when systems break.
+      <text x="20" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.6" fill="#475569">
+        putting real time into the fundamentals: inspecting requests, tracing code paths, testing limits, and fixing root causes.
       </text>
     </g>
 
-    <!-- Section label -->
-    <text x="38" y="294" font-family="ui-monospace, monospace" font-size="10.5" fill="#475569" letter-spacing="1.6">
-      // FEATURED SYSTEMS &amp; PROJECTS
-    </text>
+    <!-- FEATURED PROJECTS -->
+    <text x="38" y="294" font-family="ui-monospace, monospace" font-size="10.5" fill="#475569" letter-spacing="1.6">// FEATURED SYSTEMS &amp; PROJECTS</text>
     <line x1="274" y1="290" x2="846" y2="290" stroke="#cbd5e1" stroke-width="1"/>
 
-    <!-- Animated center hub connectors -->
-    <g stroke="#1b365d" stroke-width="1.2" opacity="0.22" fill="none">
-      <line x1="430" y1="396" x2="450" y2="396" stroke-dasharray="4 4">
-        <animate attributeName="stroke-dashoffset" from="0" to="-16" dur="2s" repeatCount="indefinite"/>
-      </line>
-      <line x1="430" y1="578" x2="450" y2="578" stroke-dasharray="4 4">
-        <animate attributeName="stroke-dashoffset" from="0" to="16" dur="2s" repeatCount="indefinite"/>
-      </line>
-      <line x1="234" y1="480" x2="234" y2="494" stroke-dasharray="4 4">
-        <animate attributeName="stroke-dashoffset" from="0" to="-16" dur="2.2s" repeatCount="indefinite"/>
-      </line>
-      <line x1="648" y1="480" x2="648" y2="494" stroke-dasharray="4 4">
-        <animate attributeName="stroke-dashoffset" from="0" to="-16" dur="2.2s" repeatCount="indefinite"/>
-      </line>
-    </g>
-
-    <!-- Bento Card 1: DLP Sandbox Gateway -->
-    <g transform="translate(38, 312)">
-      <rect width="392" height="168" rx="12" fill="url(#glass)" stroke="#cbd5e1" stroke-width="1.15"/>
-      <rect x="0" y="0" width="4" height="168" rx="2" fill="#2563eb"/>
+    <!-- Card 1: DLP -->
+    <g transform="translate(38, 310)">
+      <rect width="392" height="164" rx="12" fill="url(#glass)" stroke="#cbd5e1" stroke-width="1.15"/>
+      <rect x="0" y="0" width="4" height="164" rx="2" fill="#2563eb"/>
       <path d="M 28 24 L 38 28 L 38 36 C 38 42 33 46 28 48 C 23 46 18 42 18 36 L 18 28 Z" fill="none" stroke="#2563eb" stroke-width="1.6"/>
       <text x="50" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#0f2942">DLP Sandbox Gateway</text>
       <rect x="306" y="20" width="68" height="19" rx="9.5" fill="#eff6ff" stroke="#93c5fd"/>
@@ -184,14 +167,14 @@
         <text x="20" y="100">upstream model router. Masks API keys (prefix &amp; entropy</text>
         <text x="20" y="116">checks), PII &amp; custom DB terms with fake placeholders,</text>
         <text x="20" y="132">then restores real values across JSON &amp; split SSE chunks.</text>
-        <text x="20" y="152" fill="#64748b" font-size="10.4">4 Uvicorn workers · fcntl.flock VPN rotation on HTTP 429</text>
+        <text x="20" y="151" fill="#64748b" font-size="10.2">4 Uvicorn workers · fcntl.flock VPN rotation on HTTP 429</text>
       </g>
     </g>
 
-    <!-- Bento Card 2: Havia Voice Agent -->
-    <g transform="translate(450, 312)">
-      <rect width="396" height="168" rx="12" fill="url(#glass)" stroke="#cbd5e1" stroke-width="1.15"/>
-      <rect x="0" y="0" width="4" height="168" rx="2" fill="#ea580c"/>
+    <!-- Card 2: Havia -->
+    <g transform="translate(450, 310)">
+      <rect width="396" height="164" rx="12" fill="url(#glass)" stroke="#cbd5e1" stroke-width="1.15"/>
+      <rect x="0" y="0" width="4" height="164" rx="2" fill="#ea580c"/>
       <g transform="translate(19, 25)" fill="#ea580c">
         <rect x="0" y="9" width="3" height="8" rx="1.5"><animate attributeName="height" values="6;18;6" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y" values="10;4;10" dur="1.4s" repeatCount="indefinite"/></rect>
         <rect x="6" y="4" width="3" height="18" rx="1.5"><animate attributeName="height" values="18;7;18" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="4;9.5;4" dur="1.2s" repeatCount="indefinite"/></rect>
@@ -208,14 +191,14 @@
         <text x="20" y="100">Oracle ARM64 bridging Matrix (MSC3401) &amp; LiveKit rooms.</text>
         <text x="20" y="116">Uses noise filtering, Silero VAD v5 barge-in detection,</text>
         <text x="20" y="132">and 20 ms monotonic audio pacing for smooth playback.</text>
-        <text x="20" y="152" fill="#64748b" font-size="10.4">Gemini Live primary · Groq/Moonshine &amp; Edge/Kokoro fallback</text>
+        <text x="20" y="151" fill="#64748b" font-size="10.2">Gemini Live primary · Groq/Moonshine &amp; Edge/Kokoro fallback</text>
       </g>
     </g>
 
-    <!-- Bento Card 3: H.A.V.E. Video Pipeline -->
-    <g transform="translate(38, 494)">
-      <rect width="392" height="168" rx="12" fill="url(#glass)" stroke="#cbd5e1" stroke-width="1.15"/>
-      <rect x="0" y="0" width="4" height="168" rx="2" fill="#0f766e"/>
+    <!-- Card 3: H.A.V.E. -->
+    <g transform="translate(38, 488)">
+      <rect width="392" height="164" rx="12" fill="url(#glass)" stroke="#cbd5e1" stroke-width="1.15"/>
+      <rect x="0" y="0" width="4" height="164" rx="2" fill="#0f766e"/>
       <rect x="18" y="26" width="22" height="18" rx="4" fill="none" stroke="#0f766e" stroke-width="1.6"/>
       <polygon points="27,31 35,35 27,39" fill="#0f766e"/>
       <text x="50" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#0f2942">H.A.V.E. Video Pipeline</text>
@@ -228,14 +211,14 @@
         <text x="20" y="100">matching visuals to Whisper word timestamps, generating</text>
         <text x="20" y="116">highlighted .ass captions, and rendering clips in parallel</text>
         <text x="20" y="132">via FFmpeg subprocess filter graphs.</text>
-        <text x="20" y="152" fill="#64748b" font-size="10.4">Desktop UI · Headless CLI · Experimental MCP server</text>
+        <text x="20" y="151" fill="#64748b" font-size="10.2">Desktop UI · Headless CLI · Scoped experimental MCP server</text>
       </g>
     </g>
 
-    <!-- Bento Card 4: Flow NextGen -->
-    <g transform="translate(450, 494)">
-      <rect width="396" height="168" rx="12" fill="url(#glass)" stroke="#cbd5e1" stroke-width="1.15"/>
-      <rect x="0" y="0" width="4" height="168" rx="2" fill="#4f46e5"/>
+    <!-- Card 4: Flow NextGen -->
+    <g transform="translate(450, 488)">
+      <rect width="396" height="164" rx="12" fill="url(#glass)" stroke="#cbd5e1" stroke-width="1.15"/>
+      <rect x="0" y="0" width="4" height="164" rx="2" fill="#4f46e5"/>
       <path d="M 29 24 L 40 30 L 29 36 L 18 30 Z" fill="none" stroke="#4f46e5" stroke-width="1.5"/>
       <path d="M 18 36 L 29 42 L 40 36" fill="none" stroke="#4f46e5" stroke-width="1.5"/>
       <text x="52" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#0f2942">Flow NextGen</text>
@@ -248,29 +231,110 @@
         <text x="20" y="100">auto-download media by reading Google Flow's internal</text>
         <text x="20" y="116">batch requests and streaming replies in DevTools. Found</text>
         <text x="20" y="132">a negative-count limit bypass and moved checks to RLS.</text>
-        <text x="20" y="152" fill="#64748b" font-size="10.4">Offline after upstream API and store policy changes</text>
+        <text x="20" y="151" fill="#64748b" font-size="10.2">Offline after upstream API and store policy changes</text>
       </g>
     </g>
 
-    <!-- SECURITY & LABS STRIP -->
-    <g transform="translate(38, 678)">
-      <rect width="808" height="54" rx="10" fill="url(#glass)" stroke="#cbd5e1" stroke-width="1.1"/>
-      <text x="20" y="21" font-family="ui-monospace, monospace" font-size="9.5" fill="#c2410c" letter-spacing="1.4">// APPSEC &amp; OFFENSIVE LABS</text>
-      <text x="404" y="40" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.2" fill="#0f2942">
-        OWASP Top 10 · Request Inspection · Access Control / RLS · Path Traversal · Burp Suite · HTB · PortSwigger · Metasploitable
-      </text>
+    <!-- ARCHITECTURE FLOWS -->
+    <text x="38" y="680" font-family="ui-monospace, monospace" font-size="10.5" fill="#475569" letter-spacing="1.6">// ARCHITECTURE FLOWS</text>
+    <line x1="208" y1="676" x2="846" y2="676" stroke="#cbd5e1" stroke-width="1"/>
+
+    <g transform="translate(38, 694)">
+      <rect width="808" height="122" rx="12" fill="url(#glass)" stroke="#cbd5e1" stroke-width="1.1"/>
+      <text x="18" y="26" font-family="ui-monospace, monospace" font-size="9.5" fill="#1d4ed8" letter-spacing="0.8">DLP PROXY</text>
+      <g font-family="ui-monospace, monospace" font-size="9.5" text-anchor="middle">
+        <rect x="96" y="10" width="94" height="26" rx="6" fill="#ffffff" stroke="#93c5fd"/>
+        <text x="143" y="26.5" fill="#0f2942">LLM Client</text>
+        <rect x="218" y="10" width="128" height="26" rx="6" fill="#eff6ff" stroke="#2563eb"/>
+        <text x="282" y="26.5" fill="#1d4ed8">Mask (SQLite WAL)</text>
+        <rect x="374" y="10" width="124" height="26" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+        <text x="436" y="26.5" fill="#0f2942">Upstream Router</text>
+        <rect x="526" y="10" width="126" height="26" rx="6" fill="#fff7ed" stroke="#ea580c"/>
+        <text x="589" y="26.5" fill="#c2410c">429 → flock Rotate</text>
+        <rect x="680" y="10" width="110" height="26" rx="6" fill="#ecfdf5" stroke="#0f766e"/>
+        <text x="735" y="26.5" fill="#047857">Restore JSON/SSE</text>
+      </g>
+      <g stroke="#2563eb" stroke-width="1.3" stroke-dasharray="4 3" fill="none">
+        <line x1="190" y1="23" x2="218" y2="23"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.6s" repeatCount="indefinite"/></line>
+        <line x1="346" y1="23" x2="374" y2="23"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.6s" repeatCount="indefinite"/></line>
+        <line x1="498" y1="23" x2="526" y2="23"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.6s" repeatCount="indefinite"/></line>
+        <line x1="652" y1="23" x2="680" y2="23"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.6s" repeatCount="indefinite"/></line>
+      </g>
+
+      <line x1="18" y1="56" x2="790" y2="56" stroke="#e2e8f0" stroke-width="1"/>
+
+      <text x="18" y="88" font-family="ui-monospace, monospace" font-size="9.5" fill="#c2410c" letter-spacing="0.8">HAVIA VOICE</text>
+      <g font-family="ui-monospace, monospace" font-size="9.2" text-anchor="middle">
+        <rect x="96" y="72" width="116" height="26" rx="6" fill="#ffffff" stroke="#fdba74"/>
+        <text x="154" y="88.5" fill="#0f2942">Matrix + LiveKit</text>
+        <rect x="236" y="72" width="124" height="26" rx="6" fill="#fff7ed" stroke="#ea580c"/>
+        <text x="298" y="88.5" fill="#c2410c">Filter + Silero VAD</text>
+        <rect x="384" y="64" width="126" height="20" rx="5" fill="#eef2ff" stroke="#4f46e5"/>
+        <text x="447" y="77.5" fill="#4338ca">Gemini Live (Pri)</text>
+        <rect x="384" y="88" width="126" height="20" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+        <text x="447" y="101.5" fill="#334155">STT → LLM → TTS</text>
+        <rect x="534" y="72" width="128" height="26" rx="6" fill="#ecfdf5" stroke="#0f766e"/>
+        <text x="598" y="88.5" fill="#047857">20 ms Audio Pacer</text>
+        <rect x="686" y="72" width="104" height="26" rx="6" fill="#eff6ff" stroke="#2563eb"/>
+        <text x="738" y="88.5" fill="#1d4ed8">Live Call Out</text>
+      </g>
+      <g stroke="#ea580c" stroke-width="1.3" stroke-dasharray="4 3" fill="none">
+        <line x1="212" y1="85" x2="236" y2="85"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.6s" repeatCount="indefinite"/></line>
+        <line x1="360" y1="85" x2="384" y2="74"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.6s" repeatCount="indefinite"/></line>
+        <line x1="360" y1="85" x2="384" y2="98"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.6s" repeatCount="indefinite"/></line>
+        <line x1="510" y1="74" x2="534" y2="85"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.6s" repeatCount="indefinite"/></line>
+        <line x1="510" y1="98" x2="534" y2="85"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.6s" repeatCount="indefinite"/></line>
+        <line x1="662" y1="85" x2="686" y2="85"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.6s" repeatCount="indefinite"/></line>
+      </g>
     </g>
 
-    <!-- Certifications & Timeline footer strip -->
-    <g transform="translate(38, 744)">
-      <rect width="808" height="30" rx="8" fill="#ffffff" fill-opacity="0.86" stroke="#cbd5e1" stroke-width="1"/>
-      <text x="404" y="19" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.8" fill="#334155">
-        <tspan fill="#047857" font-weight="700">VERIFIED</tspan>  TryHackMe Advent of Cyber 2025 (24 challenges · Cert ID: THM-2BGHUQRNUB)  ·  AoC 2026 in progress
-      </text>
+    <!-- APPSEC, RED TEAMING & CERTIFICATIONS -->
+    <text x="38" y="844" font-family="ui-monospace, monospace" font-size="10.5" fill="#475569" letter-spacing="1.6">// APPSEC, RED TEAMING &amp; LABS</text>
+    <line x1="274" y1="840" x2="846" y2="840" stroke="#cbd5e1" stroke-width="1"/>
+
+    <g transform="translate(38, 860)">
+      <rect width="424" height="122" rx="12" fill="url(#glass)" stroke="#cbd5e1" stroke-width="1.1"/>
+      <text x="18" y="24" font-family="ui-monospace, monospace" font-size="9.5" fill="#c2410c" letter-spacing="1.2">OFFENSIVE &amp; APPSEC FOCUS</text>
+      <g font-family="ui-monospace, monospace" font-size="10" fill="#0f2942">
+        <rect x="18" y="36" width="106" height="22" rx="6" fill="#f8fafc" stroke="#cbd5e1"/><text x="71" y="51" text-anchor="middle">OWASP Top 10</text>
+        <rect x="132" y="36" width="144" height="22" rx="6" fill="#f8fafc" stroke="#cbd5e1"/><text x="204" y="51" text-anchor="middle">Request Inspection</text>
+        <rect x="284" y="36" width="122" height="22" rx="6" fill="#f8fafc" stroke="#cbd5e1"/><text x="345" y="51" text-anchor="middle">Burp Suite</text>
+
+        <rect x="18" y="64" width="166" height="22" rx="6" fill="#f8fafc" stroke="#cbd5e1"/><text x="101" y="79" text-anchor="middle">Access Control / RLS</text>
+        <rect x="192" y="64" width="114" height="22" rx="6" fill="#f8fafc" stroke="#cbd5e1"/><text x="249" y="79" text-anchor="middle">Path Traversal</text>
+        <rect x="314" y="64" width="92" height="22" rx="6" fill="#f8fafc" stroke="#cbd5e1"/><text x="360" y="79" text-anchor="middle">Input Val.</text>
+
+        <rect x="18" y="92" width="160" height="22" rx="6" fill="#f8fafc" stroke="#cbd5e1"/><text x="98" y="107" text-anchor="middle">Safe Archive Extract</text>
+        <rect x="186" y="92" width="126" height="22" rx="6" fill="#f8fafc" stroke="#cbd5e1"/><text x="249" y="107" text-anchor="middle">Protocol Analysis</text>
+        <rect x="320" y="92" width="86" height="22" rx="6" fill="#f8fafc" stroke="#cbd5e1"/><text x="363" y="107" text-anchor="middle">CTF Labs</text>
+      </g>
     </g>
-    <g transform="translate(38, 782)">
-      <rect width="808" height="28" rx="8" fill="#ffffff" fill-opacity="0.68" stroke="#cbd5e1" stroke-width="1"/>
-      <text x="404" y="18" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.3" fill="#475569">
+
+    <g transform="translate(476, 860)">
+      <rect width="370" height="122" rx="12" fill="url(#glass)" stroke="#cbd5e1" stroke-width="1.1"/>
+      <text x="18" y="24" font-family="ui-monospace, monospace" font-size="9.5" fill="#047857" letter-spacing="1.2">CERTIFICATIONS &amp; PLATFORMS</text>
+      <text x="18" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#0f2942">TryHackMe Advent of Cyber 2025</text>
+      <text x="18" y="65" font-family="ui-monospace, monospace" font-size="9.6" fill="#475569">24 challenges · Cert ID: <tspan fill="#047857" font-weight="700">THM-2BGHUQRNUB</tspan></text>
+      <text x="18" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" fill="#334155">Advent of Cyber 2026 — In progress</text>
+      <text x="18" y="106" font-family="ui-monospace, monospace" font-size="9.6" fill="#64748b">HTB · PortSwigger Academy · Metasploitable</text>
+    </g>
+
+    <!-- MORE PUBLIC REPOS -->
+    <text x="38" y="1010" font-family="ui-monospace, monospace" font-size="10.5" fill="#475569" letter-spacing="1.6">// MORE PUBLIC REPOS</text>
+    <line x1="196" y1="1006" x2="846" y2="1006" stroke="#cbd5e1" stroke-width="1"/>
+
+    <g transform="translate(38, 1024)">
+      <rect width="808" height="72" rx="12" fill="url(#glass)" stroke="#cbd5e1" stroke-width="1.1"/>
+      <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.8" fill="#334155">
+        <text x="20" y="29"><tspan font-weight="700" fill="#0f2942">HIVE-NextGen</tspan> (Paused NLE prototype, safe zip/catalog)   ·   <tspan font-weight="700" fill="#0f2942">DailySelfieV2</tspan> (Material Theme Builder JSON engine)</text>
+        <text x="20" y="51"><tspan font-weight="700" fill="#0f2942">Oracle-Capacity-Sentinel</tspan> (OCI poller)   ·   <tspan font-weight="700" fill="#0f2942">PyThumb-Optimizer</tspan> (1280×720 &lt;2MB)   ·   <tspan font-weight="700" fill="#0f2942">meta-rayban-converter</tspan> (EXIF)</text>
+      </g>
+    </g>
+
+    <!-- TIMELINE -->
+    <g transform="translate(38, 1110)">
+      <rect width="808" height="32" rx="8" fill="#ffffff" fill-opacity="0.84" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="404" y="20" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.4" fill="#475569">
         <tspan fill="#1d4ed8">2019</tspan> Termux · Lua · Unity/Blender
         <tspan fill="#94a3b8"> → </tspan>
         <tspan fill="#4338ca">2021</tspan> Java/Firebase · Linux
@@ -282,5 +346,5 @@
     </g>
   </g>
 
-  <rect x="0.75" y="0.75" width="878.5" height="820.5" rx="17.5" fill="none" stroke="#cbd5e1" stroke-width="1.3"/>
+  <rect x="0.75" y="0.75" width="878.5" height="1158.5" rx="17.5" fill="none" stroke="#cbd5e1" stroke-width="1.3"/>
 </svg>
