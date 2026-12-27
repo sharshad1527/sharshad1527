@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/poster-dark.svg?v=2">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/poster-light.svg?v=2">
-    <img src="./assets/poster-dark.svg?v=2" alt="Harshad Sundar - Systems & Projects Bento Poster" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/poster-dark.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/poster-light.svg?v=3">
+    <img src="./assets/poster-dark.svg?v=3" alt="Harshad Sundar - Systems & Projects Bento Poster" width="100%">
   </picture>
 
   <br><br>
@@ -19,7 +19,7 @@
 <br>
 
 <details>
-  <summary><b>Architecture Flows (DLP Proxy &amp; Hermes Voice)</b></summary>
+  <summary><b>Architecture Flows (DLP Proxy &amp; Havia Voice)</b></summary>
   <br>
 
   **DLP Sandbox Gateway**
@@ -35,7 +35,7 @@
     G --> A
   ```
 
-  **Hermes Voice Agent**
+  **Havia Voice Agent**
   ```mermaid
   flowchart LR
     A["Matrix + LiveKit Room"] --> B["Noise Filter + Silero VAD v5"]
