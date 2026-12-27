@@ -1,116 +1,112 @@
-# Systems Architecture: Autonomous Media Generation Pipeline
+<div align="center">
 
-**Philosophy:** *"What I wanted, I designed. What I needed, I engineered. I treat AI not as a replacement for coding, but as a high-level compiler—the true engineering lies in how you architect the system."*..
+# H.A.V.E. — Autonomous Media Pipeline
 
-## // The Engineering Objective
+*Turning a ~20-hour/week manual video editing workflow into a structured, script-driven Python pipeline.*
 
-The traditional video editing is highly manual and takes too much time.. constant track-snapping, manual audio syncing, and doing the same visual placements over and over.. My main goal was to reduce a 20-hour manual work into a clean data pipeline..
+![Python](https://img.shields.io/badge/Python-3.10%2B-1B365D?style=flat-square&logo=python&logoColor=white)
+![PySide6](https://img.shields.io/badge/UI-PySide6-0F766E?style=flat-square&logo=qt&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/Render-FFmpeg-EA580C?style=flat-square&logo=ffmpeg&logoColor=white)
+![Whisper](https://img.shields.io/badge/Sync-Whisper-334155?style=flat-square)
 
-By building local Python tools (PySide6, FFmpeg, Whisper) and custom network mock-servers, I turned video editing from a visual timeline task into a structured data task.. human input is only needed for curation and checking quality..
+**[View Repository →](https://github.com/sharshad1527/H.A.V.E)**
+
+</div>
 
 ---
 
-## // Visual System Architecture
+## Objective
 
-The following flowchart outlines the data routing from the initial topic generation down to the final multi-threaded FFmpeg render.
+Traditional video editing involves repetitive track snapping, manual audio syncing, and repeated visual placement. The goal of this pipeline was to convert a ~20-hour/week manual editing workflow into a structured local data pipeline where human effort stays focused on curation and final review.
+
+---
+
+## System Architecture
 
 ```mermaid
-graph TD
-    %% Custom Dark / Orange and Coffee Theme Styles
-    classDef aiEngine fill:#18181b,stroke:#ea580c,stroke-width:2px,color:#fff;
-    classDef guiApp fill:#292524,stroke:#ea580c,stroke-width:2px,color:#fff;
-    classDef database fill:#1c1917,stroke:#a8a29e,stroke-width:2px,color:#fff;
-    classDef renderCore fill:#0c0a09,stroke:#ea580c,stroke-width:2px,color:#fff;
-    classDef network fill:#292524,stroke:#a8a29e,stroke-width:2px,stroke-dasharray: 5 5,color:#fff;
-    
-    subgraph S1 ["Stage 1: The Ingestion Flow"]
+flowchart TD
+    classDef aiEngine fill:#18181b,stroke:#ea580c,stroke-width:2px,color:#f8fafc;
+    classDef guiApp fill:#292524,stroke:#ea580c,stroke-width:2px,color:#f8fafc;
+    classDef database fill:#1c1917,stroke:#94a3b8,stroke-width:2px,color:#f8fafc;
+    classDef renderCore fill:#0f172a,stroke:#38bdf8,stroke-width:2px,color:#f8fafc;
+
+    subgraph S1 ["Stage 1 · Content Ingestion"]
         direction TB
-        A1(Topic Idea) --> A2(Deep Research)
-        A2 --> A3(Scripting Engine)
-        A3 --> A4(Editor Lines)
-        A3 --> A5(Visual Prompts)
-        A3 --> A6(SEO Metadata)
+        A1("Topic Idea") --> A2("Deep Research")
+        A2 --> A3("Scripting Engine")
+        A3 --> A4("Editor Lines")
+        A3 --> A5("Visual Prompts")
+        A3 --> A6("SEO Metadata")
         class A1,A2,A3,A4,A5,A6 aiEngine;
     end
 
-    subgraph S2 ["Stage 2: Network Mocking & Downloading"]
+    subgraph S2 ["Stage 2 · Asset Collection"]
         direction TB
-        B2((Local Mock Server)):::network -.->|Intercepts API / Spoofs Rate Limit| B1[DOM Automator Ext.]
-        B1 --> B3[Raw AI Images Directory]
+        B1["Prompt Batch Input"] --> B2["Raw Visual Assets Folder"]
+        class B1,B2 database;
     end
 
-    subgraph S3 ["Stage 3: The Data Bridge"]
+    subgraph S3 ["Stage 3 · Data Bridge"]
         direction TB
-        C1{ExpressoSort GUI}:::guiApp
-        C1 -->|Syncs & Serializes| C2[(Master Routing CSV)]:::database
+        C1{"ExpressoSort GUI"}:::guiApp
+        C1 -->|"Maps & Serializes"| C2[("Master Routing CSV")]:::database
     end
 
-    subgraph S4 ["Stage 4 & 5: H.A.V.E. Pro Rendering Matrix"]
+    subgraph S4 ["Stage 4 & 5 · H.A.V.E. Render Matrix"]
         direction TB
-        D2[Local Whisper NLP]:::aiEngine -->|Calculated Word-Level Timestamps| D1{H.A.V.E. Pro Matrix}:::guiApp
-        D1 -->|Parallel Chunking| D3[FFmpeg Render Threads]:::renderCore
-        D3 -->|High-Speed Concat| D4([Final Rendered Video Container])
+        D2["Local Whisper STT"]:::aiEngine -->|"Word-Level Timestamps"| D1{"H.A.V.E. Matrix"}:::guiApp
+        D1 -->|"Parallel Chunks"| D3["FFmpeg Subprocess Threads"]:::renderCore
+        D3 -->|"Concat Demuxer"| D4(["Final Rendered Video"])
+        class D4 renderCore;
     end
 
-    %% Cross-Stage Data Routing
     A5 --> B1
     A4 --> C1
-    B3 --> C1
+    B2 --> C1
     C2 --> D1
 ```
 
 ---
 
-## // Pipeline Breakdown
+## Pipeline Stages
 
-### Stage 1: Ingestion (`engine.md`)
+### Stage 1 · Structured Ingestion (`engine.md`)
+Instead of loose ad-hoc chat prompts, the pipeline starts with a structured prompt chain that produces deterministic outputs:
+1. **Topic Generation:** Finds niche video concepts.
+2. **Research:** Gathers facts and references before scripting.
+3. **Scripting:** Drafts the narration aligned to the research.
+4. **Data Splitting:** Breaks the script into isolated **Editor Lines**, **Visual Prompts**, and **SEO Metadata** (tags, description, hashtags).
 
-The pipeline starts at Step 0, to make highly structured raw materials.. Instead of using simple chat prompts, I engineered a strict prompt architecture (`engine.md`) that acts as a cascade pipeline:
+### Stage 2 · Asset Collection
+Visual prompts generated in Stage 1 are collected into a structured local folder of raw images, indexed sequentially so the sorting bridge can pair each file with its script line without manual renaming.
 
-1. **Topic Generation:** Finding niche concepts..
-2. **Deep Research:** Gathering actual facts for the topic..
-3. **Scripting Engine:** Drafting the core script based on research parameters..
-4. **Data Splitting:** The final script is programmatically split into three outputs:
-* **Editor Lines:** Script chunked into isolated strings..
-* **Visual Prompts:** Prompts optimized for Image/Video generation..
-* **SEO Payload:** Auto-generates tags, descriptions, and hashtags..
+### Stage 3 · ExpressoSort Data Bridge
+Raw image folders cannot be fed straight into an automated renderer. **ExpressoSort** (PySide6) solves this mapping step:
+- **State-driven carousel:** Displays `[Previous]`, `[Active]`, and `[Next]` assets side by side.
+- **Line indexing:** Aligns incoming images with chronological script lines from Stage 1.
+- **CSV serialization:** Compiles a master routing CSV pairing each asset path with its exact script line.
 
-### Stage 2: Local Network Mocking & Asset Generation
+### Stage 4 · H.A.V.E. Render Matrix & Whisper Sync
+Instead of a horizontal drag-and-drop timeline, **H.A.V.E.** treats the video as structured row data:
 
-To automate downloading visual assets, I used a third-party DOM-automation extension.. But the tool added a strict server-side rate limit (10 actions) when my workflow needs 250+ actions..
+![H.A.V.E. Main UI](https://raw.githubusercontent.com/sharshad1527/H.A.V.E/main/assets/images/main_ui.png)
 
-**The AI Failure vs My Solution:**
+- **Word-level alignment:** Runs OpenAI Whisper locally and matches transcripts to CSV script lines using `rapidfuzz` to calculate cut timestamps.
+- **Dynamic captions:** Generates `.ass` subtitle files with active word highlighting from Whisper word timestamps.
+- **Silence trimming:** Detects dead-air gaps between lines to tighten pacing automatically.
+- **Per-clip overrides:** Property inspector supports entry transitions, pan/zoom effects, cropping, and caption toggles.
 
-* I first tried using LLM to decompile and patch the extension's JavaScript.. The AI wanted to rewrite the core logic, which was a dumb fix.. It broke the extension and would require fixing it again on every update..
-* **My Solution:** Instead of fighting the extension code, I intercepted the network layer.. I did some protocol analysis on the extension's Supabase database calls and built a simple local Python mock-server.. By rerouting the server handshake via `localhost`, I spoofed the Pro response.. This made an update-proof bypass, restoring unlimited automation without touching the extension code..
+### Stage 5 · Parallel FFmpeg Assembly
+Putting every filter and animation into a single huge FFmpeg graph gets fragile and memory-heavy. Instead, the renderer splits the job:
+1. **Parallel chunk encoding:** Spawns FFmpeg CLI subprocesses across threads (`ThreadPoolExecutor`) to encode each clip into MPEG-TS segments with trim and animation filters.
+2. **Stream concat:** Joins segments with FFmpeg's `concat` demuxer.
+3. **Final mux & captions:** Merges the voiceover audio track and burns the `.ass` subtitles into the final MP4.
 
-### Stage 3: The ExpressoSort Data Bridge
+### Stage 6 · Pre-Flight Thumbnail Prep (`PyThumb-Optimizer`)
+A lightweight companion PySide6 utility crops, resizes (`1280×720`), and compresses thumbnails to stay under YouTube's 2 MB upload limit without relying on web editors.
 
-Unstructured images from the web cannot be processed by an automated video engine.. I built **ExpressoSort** in PySide6 to fix this..
+---
 
-* **State-Driven UI:** A visual carousel showing three states: `[Past Asset]` (Left), `[Active Asset]` (Center), and `[Upcoming Asset]` (Right)..
-* **Automated Indexing:** Ingests the generated visuals and maps them directly to the chronological "Editor Lines" from Stage 1..
-* **Payload Serialization:** Once sorted, ExpressoSort compiles a master CSV.. This CSV serves as the final timeline blueprint, structured as `[Absolute_Image_Path] | [Script_Line_String]`..
-
-### Stage 4: H.A.V.E. Pro Render Matrix & NLP Sync
-
-H.A.V.E. Pro is a custom offline editor built in PySide6.. Instead of a horizontal timeline, it uses a chart-based rendering matrix.. It forces the system to treat the video as a list of deterministic data..
-
-![H.A.V.E. Pro Interface](https://raw.githubusercontent.com/sharshad1527/H.A.V.E/main/assets/images/Screenshot%202026-05-27%20211458.png)
-
-* **NLP Synchronization:** Integrates Whisper model locally.. The engine checks Whisper transcripts against the text in the CSV, to calculate absolute `[Start]` and `[End]` cut times down to the millisecond..
-* **Dynamic Captioning:** Uses Whisper's word-level timestamps to programmatically generate active word highlight effects.. This replicates high-engagement subtitles, without needing manual work or paid external APIs..
-* **Silence Truncation:** Finds and removes dead air based on Whisper timestamp gaps, compressing the timeline automatically for better retention..
-* **State-Driven Inspector:** A property panel allows clip-level overrides, like entry transitions, random pan/zoom animations, cropping, and subtitle visibility..
-
-### Stage 5: Multi-Threaded FFmpeg Assembly
-
-Rendering complex effects via one massive FFmpeg filtergraph often causes memory leaks and crashes.. H.A.V.E Pro runs a stable render queue:
-
-1. **Parallel Chunking:** The Python engine spawns parallel threads to render each clip individually, applying pan/zoom animations and trimming to the exact Whisper timestamps..
-2. **High-Speed Concatenation:** Uses an FFmpeg `concat` demuxer to stitch the chunks together seamlessly..
-3. **Payload Injection:** Master audio and subtitle streams are merged into the final video container..
-
-### Stage 6: Pre-Flight Optimization (PyThumb-Optimizer)
-
-To finalize deployment, I built a secondary PySide6 utility to bypass manual web-tool bottlenecks like Canva paywalls.. It programmatically crops, resizes, and compresses the generated thumbnails to meet strict platform constraints, guaranteeing sub-2MB file sizes and correct aspect ratios..
+<div align="center">
+  <sub><a href="./README.md">← Back to Profile README</a></sub>
+</div>
