@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 760" width="880" height="760">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 822" width="880" height="822">
   <defs>
-    <clipPath id="canvas"><rect width="880" height="760" rx="18"/></clipPath>
+    <clipPath id="canvas"><rect width="880" height="822" rx="18"/></clipPath>
     <clipPath id="term-clip"><rect x="572" y="34" width="274" height="148" rx="12"/></clipPath>
 
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -54,22 +54,22 @@
   </defs>
 
   <g clip-path="url(#canvas)">
-    <rect width="880" height="760" fill="url(#bg)"/>
-    <rect width="880" height="760" fill="url(#glow1)"/>
-    <rect width="880" height="760" fill="url(#glow2)"/>
-    <rect width="880" height="760" fill="url(#glow3)"/>
-    <rect width="880" height="760" fill="url(#grid-sm)"/>
-    <rect width="880" height="760" fill="url(#grid-lg)"/>
+    <rect width="880" height="822" fill="url(#bg)"/>
+    <rect width="880" height="822" fill="url(#glow1)"/>
+    <rect width="880" height="822" fill="url(#glow2)"/>
+    <rect width="880" height="822" fill="url(#glow3)"/>
+    <rect width="880" height="822" fill="url(#grid-sm)"/>
+    <rect width="880" height="822" fill="url(#grid-lg)"/>
 
     <rect x="0" y="0" width="880" height="4" fill="url(#accent)"/>
-    <rect x="0" y="757" width="880" height="3" fill="url(#accent)" opacity="0.5"/>
+    <rect x="0" y="819" width="880" height="3" fill="url(#accent)" opacity="0.5"/>
 
     <!-- Corner crosshairs -->
     <g stroke="#64748b" stroke-width="1" opacity="0.45">
       <line x1="16" y1="20" x2="26" y2="20"/><line x1="21" y1="15" x2="21" y2="25"/>
       <line x1="854" y1="20" x2="864" y2="20"/><line x1="859" y1="15" x2="859" y2="25"/>
-      <line x1="16" y1="740" x2="26" y2="740"/><line x1="21" y1="735" x2="21" y2="745"/>
-      <line x1="854" y1="740" x2="864" y2="740"/><line x1="859" y1="735" x2="859" y2="745"/>
+      <line x1="16" y1="802" x2="26" y2="802"/><line x1="21" y1="797" x2="21" y2="807"/>
+      <line x1="854" y1="802" x2="864" y2="802"/><line x1="859" y1="797" x2="859" y2="807"/>
     </g>
 
     <!-- Header hero text -->
@@ -119,7 +119,7 @@
       </rect>
 
       <g font-family="ui-monospace, monospace" font-size="10.5">
-        <text x="588" y="84" fill="#94a3b8">role    <tspan fill="#38bdf8">appsec · builder</tspan></text>
+        <text x="588" y="84" fill="#94a3b8">focus   <tspan fill="#38bdf8">appsec · red-team</tspan></text>
         <text x="588" y="105" fill="#94a3b8">os      <tspan fill="#e2e8f0">linux daily (2021+)</tspan></text>
         <text x="588" y="126" fill="#94a3b8">stack   <tspan fill="#c4b5fd">python · bash · qt</tspan></text>
         <text x="588" y="147" fill="#94a3b8">cert    <tspan fill="#6ee7b7">thm aoc 2025 · 24/24</tspan></text>
@@ -252,14 +252,23 @@
       </g>
     </g>
 
-    <!-- Certifications & Timeline footer strip -->
+    <!-- SECURITY & LABS STRIP -->
     <g transform="translate(38, 678)">
+      <rect width="808" height="54" rx="10" fill="url(#glass)" stroke="#334155" stroke-width="1.1"/>
+      <text x="20" y="21" font-family="ui-monospace, monospace" font-size="9.5" fill="#f97316" letter-spacing="1.4">// APPSEC &amp; OFFENSIVE LABS</text>
+      <text x="20" y="40" font-family="ui-monospace, monospace" font-size="10.2" fill="#e2e8f0">
+        OWASP Top 10 · Request Inspection · Access Control / RLS · Path Traversal · Safe Extraction · Burp Suite · HTB · PortSwigger · Metasploitable
+      </text>
+    </g>
+
+    <!-- Certifications & Timeline footer strip -->
+    <g transform="translate(38, 744)">
       <rect width="808" height="30" rx="8" fill="#0f172a" fill-opacity="0.78" stroke="#1e293b" stroke-width="1"/>
       <text x="404" y="19" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.8" fill="#cbd5e1">
         <tspan fill="#6ee7b7">VERIFIED</tspan>  TryHackMe Advent of Cyber 2025 (24 challenges · Cert ID: THM-2BGHUQRNUB)  ·  AoC 2026 in progress
       </text>
     </g>
-    <g transform="translate(38, 716)">
+    <g transform="translate(38, 782)">
       <rect width="808" height="28" rx="8" fill="#0f172a" fill-opacity="0.58" stroke="#1e293b" stroke-width="1"/>
       <text x="404" y="18" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.3" fill="#94a3b8">
         <tspan fill="#38bdf8">2019</tspan> Termux · Lua · Unity/Blender
@@ -273,5 +282,5 @@
     </g>
   </g>
 
-  <rect x="0.75" y="0.75" width="878.5" height="758.5" rx="17.5" fill="none" stroke="#334155" stroke-width="1.3"/>
+  <rect x="0.75" y="0.75" width="878.5" height="820.5" rx="17.5" fill="none" stroke="#334155" stroke-width="1.3"/>
 </svg>
