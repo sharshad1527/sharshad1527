@@ -4,12 +4,6 @@
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
     <img src="./assets/banner-dark.svg" alt="Harshad Sundar - Application Security, Python Automation, Self-Hosted Systems" width="100%">
   </picture>
-
-  <br><br>
-
-  <a href="https://linkedin.com/in/sharshad1527"><img src="https://img.shields.io/badge/LinkedIn-1B365D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="26"/></a>
-  <a href="mailto:dev.sharshad1527@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="26"/></a>
-  <img src="https://img.shields.io/badge/TryHackMe-AoC%202025%20Verified-0F766E?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe AoC 2025" height="26"/>
 </div>
 
 <br>
@@ -33,16 +27,16 @@
       <p>
         <img src="https://skillicons.dev/icons?i=python,bash,linux,fastapi,sqlite,git,qt,react,ts,java&perline=5" alt="Tech Stack Icons" />
       </p>
-      <sub>
-        <b>Primary:</b> Python, Bash, Linux, Chrome DevTools<br>
-        <b>Media &amp; Voice:</b> FFmpeg, Whisper, LiveKit, PySide6<br>
-        <b>Earlier / Project stack:</b> TypeScript/React (MV3), Java (2021 Android)
-      </sub>
+      <p>
+        <sub>
+          <b>Primary:</b> Python, Bash, Linux, Chrome DevTools<br>
+          <b>Media &amp; Voice:</b> FFmpeg, Whisper, LiveKit, PySide6<br>
+          <b>Project stack:</b> TypeScript/React (MV3), Java (2021 Android)
+        </sub>
+      </p>
     </td>
   </tr>
 </table>
-
----
 
 ## Featured Systems & Projects
 
@@ -50,7 +44,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>DLP Sandbox Gateway</h3>
-      <sub><code>RUNNING · PRIVATE</code> &nbsp;·&nbsp; Python · FastAPI · SQLite WAL · Faker</sub>
+      <p><sub><code>RUNNING · PRIVATE</code> &nbsp;·&nbsp; Python · FastAPI · SQLite WAL · Faker</sub></p>
       <p>
         Local reverse proxy sitting between LLM clients and an upstream model router. Masks API keys (prefix &amp; randomness checks), PII, and custom DB terms with consistent fake placeholders before prompts leave the server, then restores real values in regular and split SSE streaming replies.
       </p>
@@ -58,7 +52,7 @@
     </td>
     <td width="50%" valign="top">
       <h3>Hermes Voice Agent</h3>
-      <sub><code>RUNNING · PRIVATE</code> &nbsp;·&nbsp; Python · Matrix · LiveKit · ONNX</sub>
+      <p><sub><code>RUNNING · PRIVATE</code> &nbsp;·&nbsp; Python · Matrix · LiveKit · ONNX</sub></p>
       <p>
         Self-hosted WebRTC voice &amp; video calling service on Oracle ARM64 bridging Matrix (MSC3401) and LiveKit rooms. Uses background noise filtering, Silero VAD v5 speech detection (for natural barge-in), and 20 ms monotonic audio pacing.
       </p>
@@ -68,16 +62,16 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/sharshad1527/H.A.V.E">H.A.V.E.</a></h3>
-      <sub><code>PUBLIC · GPLv3</code> &nbsp;·&nbsp; Python · PySide6 · FFmpeg · Whisper</sub>
+      <p><sub><code>PUBLIC · GPLv3</code> &nbsp;·&nbsp; Python · PySide6 · FFmpeg · Whisper</sub></p>
       <p>
         Automated a ~20-hour/week manual video editing workflow by syncing visuals to Whisper word timestamps, generating highlighted <code>.ass</code> captions, and rendering clips in parallel with FFmpeg.
       </p>
       <p>Includes a desktop UI, a headless CLI, and an experimental MCP server with project-scoped file access, external API key storage, and caption text cleanup.</p>
-      <a href="./HAVE_AUTONOMOUS_PIPELINE.md">Read architecture notes →</a>
+      <p><a href="./HAVE_AUTONOMOUS_PIPELINE.md">Read architecture notes →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>Flow NextGen</h3>
-      <sub><code>OFFLINE · 40–50 INSTALLS</code> &nbsp;·&nbsp; Chrome MV3 · React · Supabase RLS</sub>
+      <p><sub><code>OFFLINE · 40–50 INSTALLS</code> &nbsp;·&nbsp; Chrome MV3 · React · Supabase RLS</sub></p>
       <p>
         Browser extension built to queue bulk prompts and auto-download media from Google Flow by inspecting internal batch requests and streaming responses in Chrome DevTools.
       </p>
@@ -130,21 +124,18 @@
   - **2019–2020:** Started in Termux on Android, learned Lua scripting and basic game/memory exploration, and experimented with Unity, Unreal Engine, and Blender.
 </details>
 
----
-
 ## Certifications & Labs
 
-<table>
-  <tr>
-    <td width="62%" valign="top">
-      <ul>
-        <li><b>TryHackMe Advent of Cyber 2025</b> — 24 hands-on challenges across web exploitation, network forensics, and defensive security<br><sub>Certificate ID: <code>THM-2BGHUQRNUB</code></sub></li>
-        <li><b>TryHackMe Advent of Cyber 2026</b> — In progress</li>
-        <li><b>Self-directed labs:</b> TryHackMe, Hack The Box, PortSwigger Web Security Academy, Metasploitable</li>
-      </ul>
-    </td>
-    <td width="38%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sharshad1527&layout=compact&theme=transparent&hide_border=true&title_color=1B365D&text_color=64748B" alt="Top Languages" width="100%" />
-    </td>
-  </tr>
-</table>
+- **TryHackMe Advent of Cyber 2025** — 24 hands-on challenges across web exploitation, network forensics, and defensive security (`THM-2BGHUQRNUB`)
+- **TryHackMe Advent of Cyber 2026** — In progress
+- **Self-directed labs:** TryHackMe, Hack The Box, PortSwigger Web Security Academy, Metasploitable
+
+<br>
+
+<div align="center">
+  <a href="https://linkedin.com/in/sharshad1527"><img src="https://img.shields.io/badge/LinkedIn-1B365D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="26"/></a>
+  &nbsp;
+  <a href="mailto:dev.sharshad1527@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="26"/></a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/TryHackMe-AoC%202025%20Verified-0F766E?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe AoC 2025" height="26"/>
+</div>
