@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/poster-dark.svg?v=7">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/poster-light.svg?v=7">
-    <img src="./assets/poster-dark.svg?v=7" alt="Harshad Sundar - Application Security, Red Teaming & Systems Portfolio" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/poster-dark.svg?v=8">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/poster-light.svg?v=8">
+    <img src="./assets/poster-dark.svg?v=8" alt="Harshad Sundar - Building systems, automating workflows, and reverse-engineering the fundamentals" width="100%">
   </picture>
 
   <br><br>
@@ -72,6 +72,6 @@ Self-taught developer finishing 12th grade (NIOS, 2027) and running Linux daily 
 - **2024–2025:** Reverse-engineering fundamentals, protocol analysis, and hands-on web security labs.
 - **2023:** Linux infrastructure tinkering (automated Waydroid setup scripts in Bash) and Burp Suite / OWASP Top 10 study.
 - **2021:** Built an Android chat app in Java & Firebase (voice/video calls and message reactions) and early Python GUI/OpenCV experiments.
-- **2019–2020:** Started in Termux on Android, learned Lua scripting and basic game/memory exploration, and experimented with Unity, Unreal Engine, and Blender.
+- **2019–2020:** Started in Termux on Android, GameGuardian (Lua scripting), Unity, Unreal Engine, and Blender.
 
 </details>

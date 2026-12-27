@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 1320" width="880" height="1320">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 1444" width="880" height="1444">
   <defs>
-    <clipPath id="canvas"><rect width="880" height="1320" rx="18"/></clipPath>
+    <clipPath id="canvas"><rect width="880" height="1444" rx="18"/></clipPath>
     <clipPath id="dock-clip"><rect x="568" y="34" width="274" height="148" rx="12"/></clipPath>
 
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -12,7 +12,7 @@
       <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="g-am" cx="90%" cy="22%" r="32%">
+    <radialGradient id="g-am" cx="90%" cy="20%" r="32%">
       <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
     </radialGradient>
@@ -53,44 +53,42 @@
   </defs>
 
   <g clip-path="url(#canvas)">
-    <rect width="880" height="1320" fill="url(#bg)"/>
-    <rect width="880" height="1320" fill="url(#g-em)"/>
-    <rect width="880" height="1320" fill="url(#g-am)"/>
-    <rect width="880" height="1320" fill="url(#g-tl)"/>
-    <rect width="880" height="1320" fill="url(#g-au)"/>
-    <rect width="880" height="1320" fill="url(#dots)"/>
+    <rect width="880" height="1444" fill="url(#bg)"/>
+    <rect width="880" height="1444" fill="url(#g-em)"/>
+    <rect width="880" height="1444" fill="url(#g-am)"/>
+    <rect width="880" height="1444" fill="url(#g-tl)"/>
+    <rect width="880" height="1444" fill="url(#g-au)"/>
+    <rect width="880" height="1444" fill="url(#dots)"/>
 
-    <!-- Subtle diagonal architectural slashes -->
     <g stroke="#10b981" stroke-opacity="0.06" stroke-width="1">
       <line x1="680" y1="0" x2="880" y2="200"/>
       <line x1="720" y1="0" x2="880" y2="160"/>
-      <line x1="0" y1="1120" x2="200" y2="1320"/>
+      <line x1="0" y1="1244" x2="200" y2="1444"/>
     </g>
 
     <rect x="0" y="0" width="880" height="4" fill="url(#accent)"/>
-    <rect x="0" y="1316" width="880" height="4" fill="url(#accent)" opacity="0.55"/>
+    <rect x="0" y="1440" width="880" height="4" fill="url(#accent)" opacity="0.55"/>
 
-    <!-- Corner brackets -->
     <g stroke="#10b981" stroke-width="1.3" fill="none" opacity="0.45">
       <path d="M 16 32 L 16 16 L 32 16"/>
       <path d="M 848 16 L 864 16 L 864 32"/>
-      <path d="M 16 1288 L 16 1304 L 32 1304"/>
-      <path d="M 848 1304 L 864 1304 L 864 1288"/>
+      <path d="M 16 1412 L 16 1428 L 32 1428"/>
+      <path d="M 848 1428 L 864 1428 L 864 1412"/>
     </g>
 
     <!-- HERO -->
     <g transform="translate(38, 0)">
       <text x="0" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#34d399" letter-spacing="1.1">
-        $ whoami  //  appsec · red-team · python
+        $ whoami  //  python · linux · appsec
       </text>
-      <rect x="330" y="46" width="8" height="14" rx="1" fill="#f59e0b">
+      <rect x="308" y="46" width="8" height="14" rx="1" fill="#f59e0b">
         <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
       </rect>
       <text x="0" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="800" fill="#ecfdf5" letter-spacing="-1">
         Harshad Sundar
       </text>
-      <text x="0" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.5" fill="#d1fae5" opacity="0.88">
-        Application Security · Offensive Labs · Python Automation
+      <text x="0" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14.2" fill="#d1fae5" opacity="0.9">
+        Building systems · Automating workflows · Application security
       </text>
       <text x="0" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94a3b8">
         Self-taught developer finishing 12th grade (NIOS, 2027) · Linux daily since 2021
@@ -138,24 +136,27 @@
       </circle>
     </g>
 
-    <!-- MANIFESTO -->
+    <!-- 00 · APPROACH (Harshad's original voice) -->
     <g transform="translate(38, 200)">
-      <rect width="804" height="68" rx="12" fill="url(#card)" stroke="#1f3b33" stroke-width="1.1"/>
+      <rect width="804" height="86" rx="12" fill="url(#card)" stroke="#1f3b33" stroke-width="1.1"/>
       <text x="20" y="24" font-family="ui-monospace, monospace" font-size="9.5" fill="#f59e0b" letter-spacing="1.4">// 00 · APPROACH</text>
-      <text x="20" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.6" fill="#ecfdf5">
-        Focused on application security, red-teaming labs, and Python automation. I use AI tools to move faster while
+      <text x="20" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.6" font-weight="600" fill="#ecfdf5">
+        Bridging the gap between AI-assisted development and core computer science fundamentals.
       </text>
-      <text x="20" y="59" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.6" fill="#9ca3af">
-        putting real time into the fundamentals: inspecting requests, tracing code paths, testing limits, and fixing root causes.
+      <text x="20" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" fill="#d1d5db">
+        I am a self-taught developer focused on Python architecture, headless automation, and application security.
+      </text>
+      <text x="20" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" fill="#9ca3af">
+        I learn by reverse-engineering software, optimizing complex systems, and building desktop tools to solve my own bottlenecks.
       </text>
     </g>
 
     <!-- 01 · FLAGSHIP SYSTEMS -->
-    <text x="38" y="294" font-family="ui-monospace, monospace" font-size="10.5" fill="#34d399" letter-spacing="1.6">// 01 · FLAGSHIP SYSTEMS &amp; PROJECTS</text>
-    <line x1="308" y1="290" x2="842" y2="290" stroke="#1f3b33" stroke-width="1"/>
+    <text x="38" y="312" font-family="ui-monospace, monospace" font-size="10.5" fill="#34d399" letter-spacing="1.6">// 01 · FLAGSHIP SYSTEMS &amp; PROJECTS</text>
+    <line x1="308" y1="308" x2="842" y2="308" stroke="#1f3b33" stroke-width="1"/>
 
     <!-- Card 1: DLP -->
-    <g transform="translate(38, 310)">
+    <g transform="translate(38, 328)">
       <rect width="392" height="164" rx="12" fill="url(#card)" stroke="#1f3b33" stroke-width="1.15"/>
       <rect x="0" y="0" width="392" height="3.5" rx="1.75" fill="#10b981"/>
       <path d="M 28 24 L 38 28 L 38 36 C 38 42 33 46 28 48 C 23 46 18 42 18 36 L 18 28 Z" fill="none" stroke="#10b981" stroke-width="1.6"/>
@@ -174,7 +175,7 @@
     </g>
 
     <!-- Card 2: Havia -->
-    <g transform="translate(450, 310)">
+    <g transform="translate(450, 328)">
       <rect width="392" height="164" rx="12" fill="url(#card)" stroke="#1f3b33" stroke-width="1.15"/>
       <rect x="0" y="0" width="392" height="3.5" rx="1.75" fill="#f59e0b"/>
       <g transform="translate(19, 25)" fill="#f59e0b">
@@ -198,7 +199,7 @@
     </g>
 
     <!-- Card 3: H.A.V.E. -->
-    <g transform="translate(38, 488)">
+    <g transform="translate(38, 506)">
       <rect width="392" height="164" rx="12" fill="url(#card)" stroke="#1f3b33" stroke-width="1.15"/>
       <rect x="0" y="0" width="392" height="3.5" rx="1.75" fill="#2dd4bf"/>
       <rect x="18" y="26" width="22" height="18" rx="4" fill="none" stroke="#2dd4bf" stroke-width="1.6"/>
@@ -218,7 +219,7 @@
     </g>
 
     <!-- Card 4: Flow NextGen -->
-    <g transform="translate(450, 488)">
+    <g transform="translate(450, 506)">
       <rect width="392" height="164" rx="12" fill="url(#card)" stroke="#1f3b33" stroke-width="1.15"/>
       <rect x="0" y="0" width="392" height="3.5" rx="1.75" fill="#a3e635"/>
       <path d="M 29 24 L 40 30 L 29 36 L 18 30 Z" fill="none" stroke="#a3e635" stroke-width="1.5"/>
@@ -237,64 +238,92 @@
       </g>
     </g>
 
-    <!-- 02 · LIVE PIPELINE FLOWS -->
-    <text x="38" y="682" font-family="ui-monospace, monospace" font-size="10.5" fill="#34d399" letter-spacing="1.6">// 02 · LIVE PIPELINE FLOWS</text>
-    <line x1="246" y1="678" x2="842" y2="678" stroke="#1f3b33" stroke-width="1"/>
+    <!-- 02 · LIVE PIPELINE FLOWS (ALL 4 PROJECTS) -->
+    <text x="38" y="698" font-family="ui-monospace, monospace" font-size="10.5" fill="#34d399" letter-spacing="1.6">// 02 · LIVE PIPELINE FLOWS</text>
+    <line x1="246" y1="694" x2="842" y2="694" stroke="#1f3b33" stroke-width="1"/>
 
-    <g transform="translate(38, 696)">
-      <rect width="804" height="122" rx="12" fill="url(#card)" stroke="#1f3b33" stroke-width="1.1"/>
-      <text x="18" y="26" font-family="ui-monospace, monospace" font-size="9.5" fill="#34d399" letter-spacing="0.8">DLP PROXY</text>
-      <g font-family="ui-monospace, monospace" font-size="9.5" text-anchor="middle">
-        <rect x="96" y="10" width="94" height="26" rx="6" fill="#070e0c" stroke="#10b981" stroke-opacity="0.6"/>
-        <text x="143" y="26.5" fill="#ecfdf5">LLM Client</text>
-        <rect x="218" y="10" width="128" height="26" rx="6" fill="#070e0c" stroke="#10b981"/>
-        <text x="282" y="26.5" fill="#6ee7b7">Mask (SQLite WAL)</text>
-        <rect x="374" y="10" width="124" height="26" rx="6" fill="#070e0c" stroke="#475569"/>
-        <text x="436" y="26.5" fill="#ecfdf5">Upstream Router</text>
-        <rect x="526" y="10" width="126" height="26" rx="6" fill="#070e0c" stroke="#f59e0b" stroke-opacity="0.8"/>
-        <text x="589" y="26.5" fill="#fcd34d">429 → flock Rotate</text>
-        <rect x="680" y="10" width="108" height="26" rx="6" fill="#070e0c" stroke="#2dd4bf" stroke-opacity="0.8"/>
-        <text x="734" y="26.5" fill="#5eead4">Restore JSON/SSE</text>
+    <g transform="translate(38, 712)">
+      <rect width="804" height="226" rx="12" fill="url(#card)" stroke="#1f3b33" stroke-width="1.1"/>
+
+      <!-- Row 1: DLP PROXY -->
+      <text x="18" y="29" font-family="ui-monospace, monospace" font-size="9.2" fill="#34d399" letter-spacing="0.7">DLP PROXY</text>
+      <g font-family="ui-monospace, monospace" font-size="9.3" text-anchor="middle">
+        <rect x="108" y="13" width="92" height="25" rx="6" fill="#070e0c" stroke="#10b981" stroke-opacity="0.6"/><text x="154" y="29" fill="#ecfdf5">LLM Client</text>
+        <rect x="226" y="13" width="126" height="25" rx="6" fill="#070e0c" stroke="#10b981"/><text x="289" y="29" fill="#6ee7b7">Mask (SQLite WAL)</text>
+        <rect x="378" y="13" width="122" height="25" rx="6" fill="#070e0c" stroke="#475569"/><text x="439" y="29" fill="#ecfdf5">Upstream Router</text>
+        <rect x="526" y="13" width="124" height="25" rx="6" fill="#070e0c" stroke="#f59e0b" stroke-opacity="0.8"/><text x="588" y="29" fill="#fcd34d">429 → flock Rotate</text>
+        <rect x="676" y="13" width="110" height="25" rx="6" fill="#070e0c" stroke="#2dd4bf" stroke-opacity="0.8"/><text x="731" y="29" fill="#5eead4">Restore JSON/SSE</text>
       </g>
-      <g stroke="#10b981" stroke-width="1.35" stroke-dasharray="4 3" fill="none">
-        <line x1="190" y1="23" x2="218" y2="23"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.5s" repeatCount="indefinite"/></line>
-        <line x1="346" y1="23" x2="374" y2="23"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.5s" repeatCount="indefinite"/></line>
-        <line x1="498" y1="23" x2="526" y2="23"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.5s" repeatCount="indefinite"/></line>
-        <line x1="652" y1="23" x2="680" y2="23"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.5s" repeatCount="indefinite"/></line>
+      <g stroke="#10b981" stroke-width="1.3" stroke-dasharray="4 3" fill="none">
+        <line x1="200" y1="25.5" x2="226" y2="25.5"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.5s" repeatCount="indefinite"/></line>
+        <line x1="352" y1="25.5" x2="378" y2="25.5"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.5s" repeatCount="indefinite"/></line>
+        <line x1="500" y1="25.5" x2="526" y2="25.5"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.5s" repeatCount="indefinite"/></line>
+        <line x1="650" y1="25.5" x2="676" y2="25.5"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.5s" repeatCount="indefinite"/></line>
       </g>
 
-      <line x1="18" y1="56" x2="786" y2="56" stroke="#1f3b33" stroke-width="1"/>
+      <line x1="18" y1="52" x2="786" y2="52" stroke="#1f3b33" stroke-width="1"/>
 
-      <text x="18" y="88" font-family="ui-monospace, monospace" font-size="9.5" fill="#f59e0b" letter-spacing="0.8">HAVIA VOICE</text>
+      <!-- Row 2: HAVIA VOICE -->
+      <text x="18" y="85" font-family="ui-monospace, monospace" font-size="9.2" fill="#f59e0b" letter-spacing="0.7">HAVIA VOICE</text>
+      <g font-family="ui-monospace, monospace" font-size="9" text-anchor="middle">
+        <rect x="108" y="69" width="110" height="25" rx="6" fill="#070e0c" stroke="#f59e0b" stroke-opacity="0.7"/><text x="163" y="85" fill="#ecfdf5">Matrix + LiveKit</text>
+        <rect x="242" y="69" width="120" height="25" rx="6" fill="#070e0c" stroke="#f59e0b"/><text x="302" y="85" fill="#fcd34d">Filter + Silero VAD</text>
+        <rect x="386" y="60" width="122" height="19" rx="5" fill="#070e0c" stroke="#a3e635"/><text x="447" y="73" fill="#bef264">Gemini Live (Pri)</text>
+        <rect x="386" y="84" width="122" height="19" rx="5" fill="#070e0c" stroke="#475569"/><text x="447" y="97" fill="#d1d5db">STT → LLM → TTS</text>
+        <rect x="532" y="69" width="122" height="25" rx="6" fill="#070e0c" stroke="#2dd4bf"/><text x="593" y="85" fill="#5eead4">20 ms Audio Pacer</text>
+        <rect x="678" y="69" width="108" height="25" rx="6" fill="#070e0c" stroke="#10b981"/><text x="732" y="85" fill="#6ee7b7">Live Call Out</text>
+      </g>
+      <g stroke="#f59e0b" stroke-width="1.3" stroke-dasharray="4 3" fill="none">
+        <line x1="218" y1="81.5" x2="242" y2="81.5"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.5s" repeatCount="indefinite"/></line>
+        <line x1="362" y1="81.5" x2="386" y2="70"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.5s" repeatCount="indefinite"/></line>
+        <line x1="362" y1="81.5" x2="386" y2="93.5"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.5s" repeatCount="indefinite"/></line>
+        <line x1="508" y1="70" x2="532" y2="81.5"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.5s" repeatCount="indefinite"/></line>
+        <line x1="508" y1="93.5" x2="532" y2="81.5"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.5s" repeatCount="indefinite"/></line>
+        <line x1="654" y1="81.5" x2="678" y2="81.5"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.5s" repeatCount="indefinite"/></line>
+      </g>
+
+      <line x1="18" y1="115" x2="786" y2="115" stroke="#1f3b33" stroke-width="1"/>
+
+      <!-- Row 3: H.A.V.E. -->
+      <text x="18" y="144" font-family="ui-monospace, monospace" font-size="9.2" fill="#2dd4bf" letter-spacing="0.7">H.A.V.E.</text>
       <g font-family="ui-monospace, monospace" font-size="9.2" text-anchor="middle">
-        <rect x="96" y="72" width="114" height="26" rx="6" fill="#070e0c" stroke="#f59e0b" stroke-opacity="0.7"/>
-        <text x="153" y="88.5" fill="#ecfdf5">Matrix + LiveKit</text>
-        <rect x="234" y="72" width="124" height="26" rx="6" fill="#070e0c" stroke="#f59e0b"/>
-        <text x="296" y="88.5" fill="#fcd34d">Filter + Silero VAD</text>
-        <rect x="382" y="64" width="126" height="20" rx="5" fill="#070e0c" stroke="#a3e635"/>
-        <text x="445" y="77.5" fill="#bef264">Gemini Live (Pri)</text>
-        <rect x="382" y="88" width="126" height="20" rx="5" fill="#070e0c" stroke="#475569"/>
-        <text x="445" y="101.5" fill="#d1d5db">STT → LLM → TTS</text>
-        <rect x="532" y="72" width="126" height="26" rx="6" fill="#070e0c" stroke="#2dd4bf"/>
-        <text x="595" y="88.5" fill="#5eead4">20 ms Audio Pacer</text>
-        <rect x="682" y="72" width="106" height="26" rx="6" fill="#070e0c" stroke="#10b981"/>
-        <text x="735" y="88.5" fill="#6ee7b7">Live Call Out</text>
+        <rect x="108" y="128" width="110" height="25" rx="6" fill="#070e0c" stroke="#2dd4bf" stroke-opacity="0.7"/><text x="163" y="144" fill="#ecfdf5">Script + Audio</text>
+        <rect x="242" y="128" width="128" height="25" rx="6" fill="#070e0c" stroke="#2dd4bf"/><text x="306" y="144" fill="#5eead4">Whisper + rapidfuzz</text>
+        <rect x="394" y="128" width="108" height="25" rx="6" fill="#070e0c" stroke="#475569"/><text x="448" y="144" fill="#ecfdf5">.ass Captions</text>
+        <rect x="526" y="128" width="126" height="25" rx="6" fill="#070e0c" stroke="#10b981"/><text x="589" y="144" fill="#6ee7b7">Parallel FFmpeg</text>
+        <rect x="676" y="128" width="110" height="25" rx="6" fill="#070e0c" stroke="#f59e0b" stroke-opacity="0.8"/><text x="731" y="144" fill="#fcd34d">Final MP4</text>
       </g>
-      <g stroke="#f59e0b" stroke-width="1.35" stroke-dasharray="4 3" fill="none">
-        <line x1="210" y1="85" x2="234" y2="85"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.5s" repeatCount="indefinite"/></line>
-        <line x1="358" y1="85" x2="382" y2="74"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.5s" repeatCount="indefinite"/></line>
-        <line x1="358" y1="85" x2="382" y2="98"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.5s" repeatCount="indefinite"/></line>
-        <line x1="508" y1="74" x2="532" y2="85"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.5s" repeatCount="indefinite"/></line>
-        <line x1="508" y1="98" x2="532" y2="85"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.5s" repeatCount="indefinite"/></line>
-        <line x1="658" y1="85" x2="682" y2="85"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.5s" repeatCount="indefinite"/></line>
+      <g stroke="#2dd4bf" stroke-width="1.3" stroke-dasharray="4 3" fill="none">
+        <line x1="218" y1="140.5" x2="242" y2="140.5"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.6s" repeatCount="indefinite"/></line>
+        <line x1="370" y1="140.5" x2="394" y2="140.5"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.6s" repeatCount="indefinite"/></line>
+        <line x1="502" y1="140.5" x2="526" y2="140.5"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.6s" repeatCount="indefinite"/></line>
+        <line x1="652" y1="140.5" x2="676" y2="140.5"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.6s" repeatCount="indefinite"/></line>
+      </g>
+
+      <line x1="18" y1="168" x2="786" y2="168" stroke="#1f3b33" stroke-width="1"/>
+
+      <!-- Row 4: FLOW NEXTGEN -->
+      <text x="18" y="198" font-family="ui-monospace, monospace" font-size="9.2" fill="#a3e635" letter-spacing="0.7">FLOW EXT</text>
+      <g font-family="ui-monospace, monospace" font-size="9.2" text-anchor="middle">
+        <rect x="108" y="182" width="106" height="25" rx="6" fill="#070e0c" stroke="#a3e635" stroke-opacity="0.7"/><text x="161" y="198" fill="#ecfdf5">Sidepanel UI</text>
+        <rect x="238" y="182" width="118" height="25" rx="6" fill="#070e0c" stroke="#a3e635"/><text x="297" y="198" fill="#bef264">Typed Bridge</text>
+        <rect x="380" y="182" width="120" height="25" rx="6" fill="#070e0c" stroke="#475569"/><text x="440" y="198" fill="#ecfdf5">Service Worker</text>
+        <rect x="524" y="182" width="128" height="25" rx="6" fill="#070e0c" stroke="#2dd4bf"/><text x="588" y="198" fill="#5eead4">Batch RPC Parser</text>
+        <rect x="676" y="182" width="110" height="25" rx="6" fill="#070e0c" stroke="#10b981"/><text x="731" y="198" fill="#6ee7b7">Supabase RLS</text>
+      </g>
+      <g stroke="#a3e635" stroke-width="1.3" stroke-dasharray="4 3" fill="none">
+        <line x1="214" y1="194.5" x2="238" y2="194.5"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.7s" repeatCount="indefinite"/></line>
+        <line x1="356" y1="194.5" x2="380" y2="194.5"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.7s" repeatCount="indefinite"/></line>
+        <line x1="500" y1="194.5" x2="524" y2="194.5"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.7s" repeatCount="indefinite"/></line>
+        <line x1="652" y1="194.5" x2="676" y2="194.5"><animate attributeName="stroke-dashoffset" from="0" to="-14" dur="1.7s" repeatCount="indefinite"/></line>
       </g>
     </g>
 
     <!-- 03 · APPSEC, RED TEAMING & CERTIFICATIONS -->
-    <text x="38" y="846" font-family="ui-monospace, monospace" font-size="10.5" fill="#34d399" letter-spacing="1.6">// 03 · APPSEC, RED TEAMING &amp; LABS</text>
-    <line x1="316" y1="842" x2="842" y2="842" stroke="#1f3b33" stroke-width="1"/>
+    <text x="38" y="966" font-family="ui-monospace, monospace" font-size="10.5" fill="#34d399" letter-spacing="1.6">// 03 · APPSEC, RED TEAMING &amp; LABS</text>
+    <line x1="316" y1="962" x2="842" y2="962" stroke="#1f3b33" stroke-width="1"/>
 
-    <g transform="translate(38, 860)">
+    <g transform="translate(38, 980)">
       <rect width="424" height="124" rx="12" fill="url(#card)" stroke="#1f3b33" stroke-width="1.1"/>
       <text x="18" y="24" font-family="ui-monospace, monospace" font-size="9.5" fill="#f59e0b" letter-spacing="1.2">OFFENSIVE &amp; APPSEC SKILLS</text>
       <g font-family="ui-monospace, monospace" font-size="10" fill="#ecfdf5">
@@ -310,7 +339,7 @@
       </g>
     </g>
 
-    <g transform="translate(476, 860)">
+    <g transform="translate(476, 980)">
       <rect width="366" height="124" rx="12" fill="url(#card)" stroke="#1f3b33" stroke-width="1.1"/>
       <text x="18" y="24" font-family="ui-monospace, monospace" font-size="9.5" fill="#34d399" letter-spacing="1.2">CERTIFICATIONS &amp; PLATFORMS</text>
       <text x="18" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#ecfdf5">TryHackMe Advent of Cyber 2025</text>
@@ -320,35 +349,35 @@
     </g>
 
     <!-- 04 · MORE PUBLIC REPOS -->
-    <text x="38" y="1014" font-family="ui-monospace, monospace" font-size="10.5" fill="#34d399" letter-spacing="1.6">// 04 · MORE PUBLIC REPOS</text>
-    <line x1="238" y1="1010" x2="842" y2="1010" stroke="#1f3b33" stroke-width="1"/>
+    <text x="38" y="1132" font-family="ui-monospace, monospace" font-size="10.5" fill="#34d399" letter-spacing="1.6">// 04 · MORE PUBLIC REPOS</text>
+    <line x1="238" y1="1128" x2="842" y2="1128" stroke="#1f3b33" stroke-width="1"/>
 
-    <g transform="translate(38, 1028)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
-      <rect width="260" height="58" rx="10" fill="url(#card)" stroke="#1f3b33"/>
-      <text x="14" y="24" font-size="11.5" font-weight="700" fill="#ecfdf5">HIVE-NextGen</text>
-      <text x="14" y="41" font-size="9.8" fill="#9ca3af">Paused NLE prototype · safe zip &amp; catalog</text>
+    <g transform="translate(38, 1146)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+      <rect width="260" height="54" rx="10" fill="url(#card)" stroke="#1f3b33"/>
+      <text x="14" y="23" font-size="11.5" font-weight="700" fill="#ecfdf5">HIVE-NextGen</text>
+      <text x="14" y="39" font-size="9.8" fill="#9ca3af">Paused NLE prototype · safe zip &amp; catalog</text>
 
-      <rect x="272" y="0" width="260" height="58" rx="10" fill="url(#card)" stroke="#1f3b33"/>
-      <text x="286" y="24" font-size="11.5" font-weight="700" fill="#ecfdf5">DailySelfieV2</text>
-      <text x="286" y="41" font-size="9.8" fill="#9ca3af">Material Theme Builder JSON theme engine</text>
+      <rect x="272" y="0" width="260" height="54" rx="10" fill="url(#card)" stroke="#1f3b33"/>
+      <text x="286" y="23" font-size="11.5" font-weight="700" fill="#ecfdf5">DailySelfieV2</text>
+      <text x="286" y="39" font-size="9.8" fill="#9ca3af">Material Theme Builder JSON theme engine</text>
 
-      <rect x="544" y="0" width="260" height="58" rx="10" fill="url(#card)" stroke="#1f3b33"/>
-      <text x="558" y="24" font-size="11.5" font-weight="700" fill="#ecfdf5">Oracle-Capacity-Sentinel</text>
-      <text x="558" y="41" font-size="9.8" fill="#9ca3af">Adapted OCI capacity poller (ran ~2 mo)</text>
+      <rect x="544" y="0" width="260" height="54" rx="10" fill="url(#card)" stroke="#1f3b33"/>
+      <text x="558" y="23" font-size="11.5" font-weight="700" fill="#ecfdf5">Oracle-Capacity-Sentinel</text>
+      <text x="558" y="39" font-size="9.8" fill="#9ca3af">Adapted OCI capacity poller (ran ~2 mo)</text>
 
-      <rect x="0" y="68" width="396" height="44" rx="10" fill="url(#card)" stroke="#1f3b33"/>
-      <text x="14" y="88" font-size="11" font-weight="700" fill="#ecfdf5">PyThumb-Optimizer <tspan font-weight="400" fill="#9ca3af">· PySide6 1280×720 thumbnail compressor (&lt;2MB)</tspan></text>
+      <rect x="0" y="64" width="396" height="40" rx="10" fill="url(#card)" stroke="#1f3b33"/>
+      <text x="14" y="88" font-size="10.8" font-weight="700" fill="#ecfdf5">PyThumb-Optimizer <tspan font-weight="400" fill="#9ca3af">· PySide6 1280×720 thumbnail compressor (&lt;2MB)</tspan></text>
 
-      <rect x="408" y="68" width="396" height="44" rx="10" fill="url(#card)" stroke="#1f3b33"/>
-      <text x="422" y="88" font-size="11" font-weight="700" fill="#ecfdf5">meta-rayban-converter <tspan font-weight="400" fill="#9ca3af">· Client-side JS + Python EXIF converter</tspan></text>
+      <rect x="408" y="64" width="396" height="40" rx="10" fill="url(#card)" stroke="#1f3b33"/>
+      <text x="422" y="88" font-size="10.8" font-weight="700" fill="#ecfdf5">meta-rayban-converter <tspan font-weight="400" fill="#9ca3af">· Client-side JS + Python EXIF converter</tspan></text>
     </g>
 
-    <!-- 05 · FULL JOURNEY (2019 -> 2026) -->
-    <text x="38" y="1170" font-family="ui-monospace, monospace" font-size="10.5" fill="#34d399" letter-spacing="1.6">// 05 · JOURNEY (2019 → 2026)</text>
-    <line x1="266" y1="1166" x2="842" y2="1166" stroke="#1f3b33" stroke-width="1"/>
+    <!-- 05 · DETAILED JOURNEY (2019 -> 2026) -->
+    <text x="38" y="1280" font-family="ui-monospace, monospace" font-size="10.5" fill="#34d399" letter-spacing="1.6">// 05 · JOURNEY (2019 → 2026)</text>
+    <line x1="266" y1="1276" x2="842" y2="1276" stroke="#1f3b33" stroke-width="1"/>
 
-    <g transform="translate(38, 1184)">
-      <rect width="804" height="112" rx="12" fill="url(#card)" stroke="#1f3b33" stroke-width="1.1"/>
+    <g transform="translate(38, 1294)">
+      <rect width="804" height="126" rx="12" fill="url(#card)" stroke="#1f3b33" stroke-width="1.1"/>
       <line x1="68" y1="36" x2="736" y2="36" stroke="#1f3b33" stroke-width="2"/>
       <line x1="68" y1="36" x2="736" y2="36" stroke="url(#accent)" stroke-width="1.6" stroke-dasharray="6 5">
         <animate attributeName="stroke-dashoffset" from="0" to="-22" dur="2.6s" repeatCount="indefinite"/>
@@ -357,38 +386,43 @@
       <g font-family="ui-monospace, monospace" text-anchor="middle">
         <circle cx="80" cy="36" r="6" fill="#10b981"/>
         <text x="80" y="21" font-size="10.5" font-weight="700" fill="#6ee7b7">2019–20</text>
-        <text x="80" y="60" font-size="9.5" fill="#ecfdf5">Termux &amp; Lua</text>
-        <text x="80" y="74" font-size="8.8" fill="#9ca3af">Unity · Unreal</text>
-        <text x="80" y="88" font-size="8.8" fill="#9ca3af">Blender · scripts</text>
+        <text x="80" y="59" font-size="9.2" fill="#ecfdf5">Termux &amp; Modding</text>
+        <text x="80" y="74" font-size="8.6" fill="#9ca3af">GameGuardian (Lua)</text>
+        <text x="80" y="88" font-size="8.6" fill="#9ca3af">Unity · Unreal Engine</text>
+        <text x="80" y="102" font-size="8.6" fill="#9ca3af">Blender · Python start</text>
 
         <circle cx="242" cy="36" r="6" fill="#2dd4bf"/>
         <text x="242" y="21" font-size="10.5" font-weight="700" fill="#5eead4">2021</text>
-        <text x="242" y="60" font-size="9.5" fill="#ecfdf5">Android &amp; Linux</text>
-        <text x="242" y="74" font-size="8.8" fill="#9ca3af">Java/Firebase chat</text>
-        <text x="242" y="88" font-size="8.8" fill="#9ca3af">OpenCV · daily Linux</text>
+        <text x="242" y="59" font-size="9.2" fill="#ecfdf5">Android &amp; Linux</text>
+        <text x="242" y="74" font-size="8.6" fill="#9ca3af">Java &amp; Firebase chat</text>
+        <text x="242" y="88" font-size="8.6" fill="#9ca3af">Voice/video &amp; reactions</text>
+        <text x="242" y="102" font-size="8.6" fill="#9ca3af">PyAutoGUI · OpenCV</text>
 
         <circle cx="404" cy="36" r="6" fill="#f59e0b"/>
         <text x="404" y="21" font-size="10.5" font-weight="700" fill="#fcd34d">2023</text>
-        <text x="404" y="60" font-size="9.5" fill="#ecfdf5">Linux &amp; WebSec</text>
-        <text x="404" y="74" font-size="8.8" fill="#9ca3af">Waydroid Bash tool</text>
-        <text x="404" y="88" font-size="8.8" fill="#9ca3af">Burp · OWASP Top 10</text>
+        <text x="404" y="59" font-size="9.2" fill="#ecfdf5">Linux &amp; WebSec</text>
+        <text x="404" y="74" font-size="8.6" fill="#9ca3af">Waydroid Bash tool</text>
+        <text x="404" y="88" font-size="8.6" fill="#9ca3af">OS &amp; package tinkering</text>
+        <text x="404" y="102" font-size="8.6" fill="#9ca3af">Burp · OWASP Top 10</text>
 
         <circle cx="566" cy="36" r="6" fill="#a3e635"/>
         <text x="566" y="21" font-size="10.5" font-weight="700" fill="#bef264">2024–25</text>
-        <text x="566" y="60" font-size="9.5" fill="#ecfdf5">RE &amp; CTFs</text>
-        <text x="566" y="74" font-size="8.8" fill="#9ca3af">Protocol analysis</text>
-        <text x="566" y="88" font-size="8.8" fill="#9ca3af">THM AoC 2025 (24/24)</text>
+        <text x="566" y="59" font-size="9.2" fill="#ecfdf5">RE &amp; CTFs</text>
+        <text x="566" y="74" font-size="8.6" fill="#9ca3af">Reverse-engineering</text>
+        <text x="566" y="88" font-size="8.6" fill="#9ca3af">DailySelfie v1 → v2</text>
+        <text x="566" y="102" font-size="8.6" fill="#9ca3af">THM AoC 2025 (24/24)</text>
 
         <circle cx="724" cy="36" r="6.5" fill="#10b981">
           <animate attributeName="r" values="5.5;8;5.5" dur="2.2s" repeatCount="indefinite"/>
         </circle>
         <text x="724" y="21" font-size="10.5" font-weight="700" fill="#6ee7b7">2026</text>
-        <text x="724" y="60" font-size="9.5" fill="#ecfdf5">Live Systems</text>
-        <text x="724" y="74" font-size="8.8" fill="#9ca3af">DLP · Havia · H.A.V.E</text>
-        <text x="724" y="88" font-size="8.8" fill="#9ca3af">Flow · AoC 2026</text>
+        <text x="724" y="59" font-size="9.2" fill="#ecfdf5">Live Systems</text>
+        <text x="724" y="74" font-size="8.6" fill="#9ca3af">DLP · Havia Voice</text>
+        <text x="724" y="88" font-size="8.6" fill="#9ca3af">H.A.V.E · Flow NextGen</text>
+        <text x="724" y="102" font-size="8.6" fill="#9ca3af">THM AoC 2026</text>
       </g>
     </g>
   </g>
 
-  <rect x="0.75" y="0.75" width="878.5" height="1318.5" rx="17.5" fill="none" stroke="#1f3b33" stroke-width="1.3"/>
+  <rect x="0.75" y="0.75" width="878.5" height="1442.5" rx="17.5" fill="none" stroke="#1f3b33" stroke-width="1.3"/>
 </svg>
