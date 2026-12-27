@@ -166,10 +166,10 @@
       <text x="50" y="53" font-family="ui-monospace, monospace" font-size="9.4" fill="#4b5e57">PRIVATE · Python · FastAPI · SQLite WAL · Faker</text>
       <line x1="20" y1="65" x2="372" y2="65" stroke="#dde7e2" stroke-width="1"/>
       <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" fill="#2c3e37">
-        <text x="20" y="84">Local reverse proxy sitting between LLM clients and an</text>
-        <text x="20" y="100">upstream model router. Masks API keys (prefix &amp; entropy</text>
-        <text x="20" y="116">checks), PII &amp; custom DB terms with fake placeholders,</text>
-        <text x="20" y="132">then restores real values across JSON &amp; split SSE chunks.</text>
+        <text x="20" y="84">Local reverse proxy between LLM clients and an AI model</text>
+        <text x="20" y="100">router. Masks API keys (prefix &amp; randomness checks), PII</text>
+        <text x="20" y="116">&amp; custom DB terms with fake placeholders, then restores</text>
+        <text x="20" y="132">real values across JSON &amp; split SSE streaming chunks.</text>
         <text x="20" y="151" fill="#047857" font-size="10.2">4 Uvicorn workers · fcntl.flock VPN rotation on HTTP 429</text>
       </g>
     </g>
@@ -190,10 +190,10 @@
       <text x="52" y="53" font-family="ui-monospace, monospace" font-size="9.4" fill="#4b5e57">PRIVATE · Python · Matrix · LiveKit · ONNX</text>
       <line x1="20" y1="65" x2="372" y2="65" stroke="#dde7e2" stroke-width="1"/>
       <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.2" fill="#2c3e37">
-        <text x="20" y="84">Self-hosted WebRTC voice &amp; video calling agent running on</text>
-        <text x="20" y="100">Oracle ARM64 bridging Matrix (MSC3401) &amp; LiveKit rooms.</text>
-        <text x="20" y="116">Uses noise filtering, Silero VAD v5 barge-in detection,</text>
-        <text x="20" y="132">and 20 ms monotonic audio pacing for smooth playback.</text>
+        <text x="20" y="84">Voice &amp; video calling bot running on my Oracle ARM64</text>
+        <text x="20" y="100">server (Matrix + LiveKit). Uses noise filtering, Silero</text>
+        <text x="20" y="116">VAD v5 speech detection (so callers can interrupt), and</text>
+        <text x="20" y="132">20 ms audio pacing so replies stay smooth.</text>
         <text x="20" y="151" fill="#b45309" font-size="10.2">Gemini Live primary · Groq/Moonshine &amp; Edge/Kokoro fallback</text>
       </g>
     </g>
