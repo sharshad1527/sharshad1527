@@ -25,9 +25,9 @@
   <br>
 
 ### Harshad Sundar
-**Application Security · Red-Teaming Labs · Python Automation**
+**Building systems · Automating workflows · Application security**
 
-Self-taught developer finishing 12th grade (NIOS, 2027) and running Linux daily since 2021. I use AI tools to move faster while putting real time into the fundamentals: inspecting requests, tracing code paths, testing limits, and fixing root causes when systems break.
+Bridging the gap between AI-assisted development and core computer science fundamentals. I am a self-taught developer focused on Python architecture, headless automation, and application security. I learn by reverse-engineering software, optimizing complex systems, and building desktop tools to solve my own bottlenecks.
 
 ---
 
