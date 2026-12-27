@@ -1,17 +1,15 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img src="./assets/banner-dark.svg" alt="Harshad Sundar - Application Security, Python Automation, Self-Hosted Systems" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=2">
+    <img src="./assets/banner-dark.svg?v=2" alt="Harshad Sundar - Application Security, Automation, Systems" width="100%">
   </picture>
 </div>
-
-<br>
 
 <table>
   <tr>
     <td width="54%" valign="top">
-      <h3>About</h3>
+      <p><b>About</b></p>
       <p>
         Self-taught developer finishing 12th grade (NIOS, 2027) and running Linux daily since 2021.
         I use AI tools to move faster, while putting the real time into the fundamentals: reading network traffic, tracing code paths, and fixing root causes when systems break.
@@ -23,7 +21,7 @@
       </ul>
     </td>
     <td width="46%" valign="top">
-      <h3>Core Toolkit</h3>
+      <p><b>Core Toolkit</b></p>
       <p>
         <img src="https://skillicons.dev/icons?i=python,bash,linux,fastapi,sqlite,git,qt,react,ts,java&perline=5" alt="Tech Stack Icons" />
       </p>
@@ -118,6 +116,8 @@
   - **[HIVE-NextGen](https://github.com/sharshad1527/HIVE-NextGen)** *(Paused pre-alpha, GPLv3)* — PySide6/PyAV desktop video editor prototype with timeline UI, background FFmpeg proxies, safe archive extraction, HTTPS-only remote catalog downloads, and companion JSON effects store ([HIVE-Effects-Store](https://github.com/sharshad1527/HIVE-Effects-Store)).
   - **[DailySelfieV2](https://github.com/sharshad1527/DailySelfieV2)** *(WIP)* — PySide6 daily photo app with a custom theming engine that parses Google Material Theme Builder JSON exports.
   - **[Oracle-Capacity-Sentinel](https://github.com/sharshad1527/Oracle-Capacity-Sentinel)** — Adapted cross-platform Python/Bash automation tool I ran for ~2 months for Oracle Cloud capacity polling before switching to PAYG.
+  - **[PyThumb-Optimizer](https://github.com/sharshad1527/PyThumb-Optimizer)** — PySide6 desktop utility to crop, stretch, and compress YouTube thumbnails to 1280×720 under the 2 MB limit.
+  - **[meta-rayban-converter](https://github.com/sharshad1527/meta-rayban-converter)** — Client-side browser tool and Python CLI for resizing photos and writing Ray-Ban Meta camera EXIF tags locally.
   - **2024–2025:** Reverse-engineering fundamentals, protocol analysis, and hands-on web security labs.
   - **2023:** Linux infrastructure tinkering (automated Waydroid setup scripts in Bash) and Burp Suite / OWASP Top 10 study.
   - **2021:** Built an Android chat app in Java &amp; Firebase (voice/video calls and message reactions) and early Python GUI/OpenCV experiments.
