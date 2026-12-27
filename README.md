@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/poster-dark.svg?v=6">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/poster-light.svg?v=6">
-    <img src="./assets/poster-dark.svg?v=6" alt="Harshad Sundar - Application Security, Red Teaming & Systems Portfolio" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/poster-dark.svg?v=7">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/poster-light.svg?v=7">
+    <img src="./assets/poster-dark.svg?v=7" alt="Harshad Sundar - Application Security, Red Teaming & Systems Portfolio" width="100%">
   </picture>
 
   <br><br>
@@ -17,11 +17,11 @@
 
   <br><br>
 
-  <a href="https://linkedin.com/in/sharshad1527"><img src="https://img.shields.io/badge/LinkedIn-1B365D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="26"/></a>
+  <a href="https://linkedin.com/in/sharshad1527"><img src="https://img.shields.io/badge/LinkedIn-065F46?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="26"/></a>
   &nbsp;
   <a href="mailto:dev.sharshad1527@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="26"/></a>
   &nbsp;
-  <img src="https://img.shields.io/badge/TryHackMe-AoC%202025%20Verified-0F766E?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe AoC 2025" height="26"/>
+  <img src="https://img.shields.io/badge/TryHackMe-AoC%202025%20Verified-B45309?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe AoC 2025" height="26"/>
 </div>
 
 <br>
